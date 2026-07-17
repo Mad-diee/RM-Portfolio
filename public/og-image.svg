@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0F0F0F"/>
+  <rect x="60" y="60" width="1080" height="510" rx="24" fill="#171717" stroke="#262626" stroke-width="2"/>
+  <text x="100" y="280" fill="#FAFAFA" font-family="system-ui,sans-serif" font-size="72" font-weight="600">Rohini</text>
+  <text x="100" y="360" fill="#7C3AED" font-family="system-ui,sans-serif" font-size="32">MBA Candidate · Business Analytics · Product Management</text>
+  <text x="100" y="420" fill="#737373" font-family="system-ui,sans-serif" font-size="24">Technology + Business Strategy</text>
+</svg>
